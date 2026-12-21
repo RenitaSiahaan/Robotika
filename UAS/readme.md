@@ -153,4 +153,4 @@ uas-robotika-hsv-surveillance/
 
 - Video demonstrasi dan pengujian robot
 - Slide presentasi (PPT)
-- Draft paper (menyusul)
+- Draft paper
