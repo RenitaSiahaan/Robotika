@@ -12,8 +12,7 @@ Aplikasi *computer vision* berbasis **Python + OpenCV** yang terhubung ke robot 
 | Metode AI | Haar Cascade Classifier (Viola-Jones, *machine learning* berbasis AdaBoost) |
 | Kendali | *Computer vision*: segmentasi warna HSV untuk menggerakkan robot |
 | AI untuk Surveillance | Deteksi wajah Haar Cascade, *snapshot* otomatis, dan log CSV |
-| Draft Paper | Folder Google Drive (menyusul) |
-| Presentasi dan Demo | Folder Google Drive (slide dan video rekaman) |
+| Draft Paper, Presentasi dan Demo | Folder Google Drive |
 
 ## Cara Kerja Sistem
 
